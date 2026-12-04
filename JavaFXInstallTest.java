@@ -7,7 +7,7 @@ import javafx.scene.control.TextField;
 import javafx.scene.layout.VBox;
 import javafx.stage.Stage;
 
-// A small installation check for the CMP 128 Honors GUI project.
+// A small installation check for the CMP 129 Week 12 lab.
 // Save this file as JavaFXInstallTest.java.
 public class JavaFXInstallTest extends Application {
 
@@ -15,7 +15,7 @@ public class JavaFXInstallTest extends Application {
     private int clickCount = 0;
 
     // Standard Java entry point.
-    // For the saved SDK settings, use Run and Debug > Run Honors JavaFX.
+    // For the saved SDK settings, use Run and Debug > Run JavaFX.
     public static void main(String[] args) {
         launch(args);
     }
@@ -48,7 +48,7 @@ public class JavaFXInstallTest extends Application {
 
         // Put the layout into a scene, then display it in the window.
         Scene scene = new Scene(root, 440, 180);
-        stage.setTitle("CMP 128 Honors JavaFX Installation Test");
+        stage.setTitle("CMP 129 JavaFX Installation Test");
         stage.setScene(scene);
         stage.show();
     }

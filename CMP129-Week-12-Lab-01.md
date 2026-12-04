@@ -241,7 +241,7 @@ Submission
 Students must push:
 
 CalculatorApp.java
-Lab-01/AI-Use-Report.md
+AI-Use-Report.md
 
 Suggested commit messages:
 

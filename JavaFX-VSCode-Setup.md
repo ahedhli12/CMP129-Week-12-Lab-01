@@ -2,7 +2,7 @@
 
 ## CMP-129 Week 12 Lab 01 — JavaFX Calculator
 
-Set up the JavaFX SDK one time. After that, use **Run and Debug → Run CMP129 JavaFX**. There is no path prompt on every run.
+Set up the JavaFX SDK one time. After that, use **Run and Debug → Run JavaFX**. There is no path prompt on every run.
 
 ### Step 1 — Install Java and VS Code
 1. Install a full **JDK** (not just a JRE). Use a JavaFX SDK version compatible with your JDK.
@@ -40,17 +40,16 @@ Forward slashes are easiest to use in both JSON files, including on Windows. Kee
 - `launch.json` tells Java where to find JavaFX at run time. The `--add-modules javafx.controls` option loads the JavaFX controls module.
 
 ### Step 4 — Run the installation test
-1. Open **Run and Debug** with **Ctrl+Shift+D**.
-2. Select **Run CMP129 JavaFX**, then click the green Run button.
-3. If the menu lists several applications, type the number beside **JavaFXInstallTest** and press Enter.
-4. A small window should open. Click **Test Button** and verify that you see **Success! Button clicked.**
 
-Keep `LabLauncher.java` unchanged. It searches the repository root for JavaFX applications, so you do not need to edit `mainClass` for each program. If you later complete `CalculatorApp.java` as a JavaFX `Application`, it will appear in the menu automatically.
+1. Open `JavaFXInstallTest.java` so it is the active editor tab.
+2. Open **Run and Debug** with **Ctrl+Shift+D**, select **Run JavaFX**, and click the green Run button.
+3. Enter a name and click **Test JavaFX**. The window should show a greeting and a button click count.
+4. Close the test window. When your calculator is ready, open `CalculatorApp.java` and use the same **Run JavaFX** configuration.
 
 ### Step 5 — Complete the assignment
 Your required file is `CalculatorApp.java`, in the repository root, with **no package statement**. Keep the class named `CalculatorApp` and follow the separate lab instructions. The supplied installation test is only to verify JavaFX; **it is not a calculator solution**.
 
-Do not use the plain **Run Java** shortcut if it does not include the JavaFX VM arguments. Use **Run and Debug → Run CMP129 JavaFX**.
+Do not use the plain **Run Java** shortcut if it does not include the JavaFX VM arguments. Use **Run and Debug → Run JavaFX**.
 
 ### Troubleshooting
 
@@ -58,10 +57,10 @@ Do not use the plain **Run Java** shortcut if it does not include the JavaFX VM 
 | --- | --- |
 | Red underline under `javafx.*` | Verify the path ending in `lib/*.jar` in `settings.json`. Run **Java: Clean Java Language Server Workspace** if needed. |
 | `Module javafx.controls not found` or boot-layer error | Verify that `launch.json` points to the **extracted** `lib` folder, not the ZIP or `bin` folder. |
-| `JavaFX runtime components are missing` | Select **Run CMP129 JavaFX** in Run and Debug instead of the regular Run Java button. |
+| `JavaFX runtime components are missing` | Select **Run JavaFX** in Run and Debug instead of the regular Run Java button. |
 | `UnsupportedClassVersionError` | Your JDK and JavaFX SDK are incompatible; use a compatible pair. |
-| `Could not find or load main class LabLauncher` | Open the repository's top-level folder, save files, and verify the Java extensions are installed. |
-| No JavaFX app found | Run or restore `JavaFXInstallTest.java`; your calculator must extend `Application` when implemented. |
+| Could not find the main class | Open the repository root in VS Code and make the Java file you want to run the active tab. |
+| No launchable JavaFX application | Start with `JavaFXInstallTest.java`. Your completed calculator must extend `Application`. |
 
 **No Maven setup or project generator is required for this manual SDK approach.** A `pom.xml` may be present for other workflows, but these instructions use the SDK and VS Code Run and Debug.
 
